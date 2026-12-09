@@ -16,7 +16,7 @@ Use this skill when the user has a deck.json (or similar card/game asset manifes
 ## How to use
 
 ```bash
-node preflight.js <deck.json> [--assets-dir ./images]
+deck-preflight <deck.json> [--assets-dir ./images]
 ```
 
 ## Checks performed
