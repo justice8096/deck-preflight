@@ -1,6 +1,6 @@
 ---
 name: deck-preflight
-description: Validate card deck JSON files for completeness, duplicates, and asset references
+description: "Validate card deck JSON files for completeness, duplicates, and asset references"
 version: 0.1.0
 ---
 
@@ -16,7 +16,7 @@ Use this skill when the user has a deck.json (or similar card/game asset manifes
 ## How to use
 
 ```bash
-node preflight.js <deck.json> [--assets-dir ./images]
+deck-preflight <deck.json> [--assets-dir ./images]
 ```
 
 ## Checks performed

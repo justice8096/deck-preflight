@@ -1,0 +1,13 @@
+{
+  "name": "deck-preflight",
+  "version": "1.0.0",
+  "description": "Checks a card deck JSON file before use: required fields, duplicate IDs and names, missing image files, and uneven metadata.",
+  "author": {
+    "name": "Justice E. Chase",
+    "url": "https://github.com/justice8096"
+  },
+  "license": "CC0-1.0",
+  "homepage": "https://github.com/justice8096/deck-preflight",
+  "repository": "https://github.com/justice8096/deck-preflight",
+  "keywords": ["cards", "games", "json", "validation", "assets"]
+}
