@@ -8,7 +8,7 @@
   "exports": { ".": "./src/index.js" },
   "scripts": { "test": "vitest run" },
   "author": "Justice",
-  "license": "MIT",
+  "license": "CC0-1.0",
   "keywords": ["deck", "cards", "validation", "preflight", "tarot"],
   "devDependencies": { "vitest": "^3.0.0" }
 }

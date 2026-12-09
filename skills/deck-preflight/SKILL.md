@@ -1,6 +1,6 @@
 ---
 name: deck-preflight
-description: Validate card deck JSON files for completeness, duplicates, and asset references
+description: "Validate card deck JSON files for completeness, duplicates, and asset references"
 version: 0.1.0
 ---
 
